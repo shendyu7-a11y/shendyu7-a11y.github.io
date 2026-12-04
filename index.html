@@ -690,11 +690,10 @@ section.s{position:relative}
       <article class="proj">
         <div class="no"><span class="mono">PRJ-08 · Polban · 2024</span><span class="mono">Design · FEA</span></div>
         <h3>Design and FEA Validation of a Motorcycle Footstep</h3>
-        <p>Modelled a motorcycle footstep in SolidWorks from scratch, with function and manufacturability in mind, then checked it with a static FEA in AISI 304 stainless steel: fixed at the mounting point, with a static load on the body to represent a rider's weight.</p>
+        <p>Modelled a motorcycle footstep in SolidWorks from scratch, with function and manufacturability in mind, then checked it with a static FEA in AISI 304 stainless steel: fixed at the mounting point, with a 100 N static load on the body.</p>
         <ul class="pts">
-          <li>Max von Mises stress of 22.81 MPa at the base fillet, far below the 206.8 MPa yield.</li>
-          <li>Max displacement of 0.0208 mm, so the part stays rigid under load.</li>
-          <li>Factor of safety of 9.06; topology optimisation suggested next to cut weight.</li>
+          <li>Max von Mises stress of 2.29 MPa near the fixed mounting, far below the 206.8 MPa yield.</li>
+          <li>Factor of safety of about 90 (206.8 / 2.29); topology optimisation suggested next to cut weight.</li>
         </ul>
         <div class="calc-grid">
           <figure><button type="button" class="thumb" data-full="certs/fs-cad.jpg" data-title="3D model · Footstep modelled in SolidWorks"><img src="certs/fs-cad.jpg" alt="SolidWorks 3D model of the motorcycle footstep" loading="lazy"></button><figcaption><strong>3D model</strong> Footstep modelled in SolidWorks</figcaption></figure>
